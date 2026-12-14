@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "毛概慕课助手 · 客户版",
+  "description": "检查毛概课程进度，使用自己的 API 密钥。仅用于允许辅助的练习。执行补项可能公开回复或自动交卷。",
+  "version": "1.10.1",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "action": {
+    "default_title": "毛概慕课助手 · 客户版",
+    "default_popup": "panel.html"
+  },
+  "icons": {
+    "16": "16.png",
+    "48": "48.png",
+    "128": "128.png"
+  },
+  "host_permissions": [
+    "https://apihub.agnes-ai.com/*",
+    "https://api.groq.com/*",
+    "https://open.bigmodel.cn/*"
+  ],
+  "background": {
+    "service_worker": "api-worker.js"
+  }
+}
